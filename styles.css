@@ -1,0 +1,47 @@
+.attribution { 
+    font-size: 11px; 
+    text-align: center;
+    margin-top: 100px; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+.card{
+    background-color: white;
+    border-radius: 16px;
+    width: 320px;
+    padding: 16px;
+    display: relative;
+    margin-left: 400px;
+    transform: translateY(-30px);
+
+}
+body{
+    background-color: hsl(47, 88%, 63%);
+    align-items: center;
+    margin: 200px;
+    font-family: "Figtree", sans-serif;
+}
+
+img{
+    border-radius: 5px;
+    width:320px;
+}
+.learn{
+    background-color: hsl(47, 88%, 63%);
+    border-radius: 5px;
+    padding: 5px;
+    width: 65px;
+    font-weight: bold;
+}
+.para{
+    color: gray;
+}
+.image-avatar{
+    width: 35px;
+    margin-right: 10px;
+}
+.avatar{
+    display: flex;
+    font-weight: bold;
+}
